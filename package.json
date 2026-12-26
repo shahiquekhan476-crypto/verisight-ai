@@ -1,0 +1,14 @@
+{
+  "name": "verisight-ai",
+  "version": "1.0.0",
+  "description": "Hardened Pre-Shipment Live Inspection OS solving fraud, camera limits, factory bandwidth, liability, unit economics, and AI lock-in.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check lib/aql.js && node --check lib/integrity.js && node --check lib/economics.js && node --check lib/aiAdapter.js && node --check lib/store.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
