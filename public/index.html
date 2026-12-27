@@ -2,158 +2,208 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VeriSight AI — Hardened Pre-Shipment Inspection OS</title>
-  <meta name="description" content="Fraud-resistant, low-bandwidth live factory pre-shipment inspection for sub-$30K orders. Deterministic ISO 2859-1 AQL sampling, SHA-256 hash-chained evidence, multilingual floor guidance, and human QC escalation.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>kuchbhi — Live Pre-Shipment Inspection &amp; Verified Buyer Call Platform</title>
+  <meta name="description" content="kuchbhi connects exporters and global buyers over live video calls with built-in AI guidance, real-time AI-generated photo detection in chat, ISO 2859-1 AQL verification, and tamper-proof audit certificates.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="VeriSight AI — Hardened Pre-Shipment Live Inspection OS">
-  <meta property="og:description" content="Catch factory defects before wiring the 70% balance. Try the live interactive demo: ISO 2859-1 AQL calculator, anti-spoof SHA-256 ledger, multilingual floor app, Human QC review & honest unit economics.">
+  <meta property="og:title" content="kuchbhi — Live Video Inspection &amp; AI Fraud-Alert Buyer Chat">
+  <meta property="og:description" content="Talk directly to buyers over live video with built-in AI co-pilot, unlimited messaging, real AI-photo scanning alerts, and verified AQL certificates.">
   <meta property="og:url" content="https://shahiquekhan476-crypto.github.io/verisight-ai/">
   <meta property="og:image" content="https://shahiquekhan476-crypto.github.io/verisight-ai/assets/hero-factory.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VeriSight AI — Hardened Pre-Shipment Inspection OS">
-  <meta name="twitter:description" content="Interactive demo: anti-spoof SHA-256 factory inspection, ISO 2859-1 AQL math, low-bandwidth multilingual floor app, and honest COGS waterfall.">
+  <meta name="twitter:title" content="kuchbhi — Live Pre-Shipment Inspection &amp; Buyer Call">
+  <meta name="twitter:description" content="Live buyer video calls, unlimited chat with real AI-photo detection alerts, and ISO 2859-1 AQL inspection tools.">
   <meta name="twitter:image" content="https://shahiquekhan476-crypto.github.io/verisight-ai/assets/hero-factory.jpg">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315181c'/%3E%3Cpath d='M16 25s6.5-3.2 6.5-8V9.5L16 7l-6.5 2.5V17c0 4.8 6.5 8 6.5 8z' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='m13 16 2 2 4-4' fill='none' stroke='%238ee0c2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23059669'/%3E%3Cstop offset='1' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M16 24s6.5-3 6.5-8V9.5L16 7 9.5 9.5V16c0 5 6.5 8 6.5 8z' fill='none' stroke='%23fff' stroke-width='2.1'/%3E%3Cpath d='m13 16 2 2 4-4' fill='none' stroke='%23fff' stroke-width='2.1' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <!-- ================= COOL LOADING SCREEN ================= -->
+  <div id="splash-screen" class="splash-screen" role="status" aria-live="polite" aria-label="Loading kuchbhi">
+    <div class="splash-inner">
+      <div class="splash-logo-ring" aria-hidden="true">
+        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+      </div>
+      <h1 class="splash-title">kuchbhi</h1>
+      <p class="splash-sub">Live Inspection • Buyer Video • AI Photo Shield</p>
+      <div class="splash-bar-track"><div class="splash-bar-fill" id="splash-bar-fill"></div></div>
+      <div class="splash-status" id="splash-status">Initializing ISO 2859-1 engine…</div>
+      <button type="button" class="splash-skip" id="btn-skip-splash">Skip Intro</button>
+    </div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
   <header class="site-header">
     <div class="header-inner">
-      <a href="#overview" class="brand" id="brand-home-link">
+      <a href="#home" class="brand" id="brand-home-link">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
             <path d="m9 12 2 2 4-4"></path>
           </svg>
         </span>
-        <span class="brand-name">VeriSight AI</span>
-        <span class="brand-tag">HARDENED</span>
+        <span class="brand-name">kuchbhi</span>
+        <span class="brand-sub-pill">Live QC</span>
       </a>
 
-      <nav class="primary-nav" aria-label="Primary navigation">
-        <a href="#overview" class="nav-link" data-route="overview" id="nav-overview">Overview</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link" data-route="home" id="nav-home">Home</a>
+        <a href="#about" class="nav-link" data-route="about" id="nav-about">About</a>
+        <a href="#buyer" class="nav-link" data-route="buyer" id="nav-buyer">Contact Buyer <span class="nav-badge">AI</span></a>
         <a href="#audits" class="nav-link" data-route="audits" id="nav-audits">Audits</a>
-        <a href="#floor" class="nav-link" data-route="floor" id="nav-floor">Floor App</a>
-        <a href="#review" class="nav-link" data-route="review" id="nav-review">
-          Human QC <span class="nav-badge" id="nav-escalation-count">0</span>
-        </a>
-        <a href="#certificate" class="nav-link" data-route="certificate" id="nav-certificate">Certificate</a>
-        <a href="#economics" class="nav-link" data-route="economics" id="nav-economics">Economics</a>
+        <a href="#contact" class="nav-link" data-route="contact" id="nav-contact">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn btn-primary btn-sm" id="btn-open-new-audit">+ New Inspection</button>
+        <button type="button" class="plan-chip" id="header-plan-chip">Free • 0/3 Photos</button>
+        <button type="button" class="btn btn-amber btn-sm" id="btn-header-upgrade">Upgrade</button>
       </div>
     </div>
   </header>
 
-  <main class="main-shell">
-    <!-- ============ VIEW 1: OVERVIEW / WEBSITE ============ -->
-    <section id="view-overview" class="view-section" aria-label="Product Overview">
-      <div class="incentive-banner" style="background:var(--bg-surface); border-color:var(--border-strong); color:var(--text-primary); margin-bottom:20px;">
-        <span style="font-size:0.84rem;">
-          <strong style="color:var(--accent);">Interactive Sample Demo</strong> — Explore 4 pre-loaded export shipments, test anti-spoof checks, run ISO 2859-1 AQL math, and verify SHA-256 certificates live.
-        </span>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-share-link">Copy Share Link</button>
-          <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-demo">Reset Demo</button>
-        </div>
-      </div>
+  <!-- ================= STICKY MOBILE BOTTOM NAV ================= -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="#home" class="mob-nav-link" data-route="home">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#about" class="mob-nav-link" data-route="about">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span>About</span>
+    </a>
+    <a href="#buyer" class="mob-nav-link" data-route="buyer">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+      <span>Buyer</span>
+    </a>
+    <a href="#audits" class="mob-nav-link" data-route="audits">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <span>Audits</span>
+    </a>
+    <a href="#contact" class="mob-nav-link" data-route="contact">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Contact</span>
+    </a>
+  </nav>
 
-      <div class="hero-grid">
+  <main class="main-shell">
+    <!-- ============ PAGE 1: HOME ============ -->
+    <section id="view-home" class="view-section" aria-label="Home">
+      <div class="hero-banner">
         <div>
-          <span class="section-kicker">Pre-Shipment Screening &amp; Verification OS</span>
-          <h1 class="hero-title">Catch factory defects before you wire the 70% balance.</h1>
+          <span class="section-kicker">Welcome to kuchbhi • Pre-Shipment Inspection OS</span>
+          <h1 class="hero-title">Verify every shipment live before releasing payment.</h1>
           <p class="hero-lead">
-            Built specifically to solve the real-world failures of remote AI inspection: tamper-evident anti-spoof challenges, low-bandwidth factory floor mode, deterministic ISO 2859-1 AQL math, and automatic human QC escalation for borderline or high-value orders.
+            <strong>kuchbhi</strong> replaces slow, expensive $268–$600/day agency visits with direct live video calls between factories and buyers, built-in multilingual AI guidance, real-time <strong>AI-generated photo fraud alerts</strong> in chat, and tamper-proof ISO 2859-1 AQL certificates.
           </p>
           <div class="hero-cta-row">
-            <button type="button" class="btn btn-primary" id="hero-start-audit">Launch New Inspection</button>
-            <a href="#floor" class="btn btn-dark" id="hero-open-floor">Open Factory Floor App</a>
-            <a href="#certificate" class="btn btn-secondary" id="hero-sample-cert">Verify Sample Certificate</a>
+            <a href="#buyer" class="btn btn-primary" id="hero-cta-buyer">Contact Buyer (Video + AI)</a>
+            <a href="#about" class="btn btn-ocean" id="hero-cta-about">How It Works &amp; Business</a>
+            <a href="#audits" class="btn btn-secondary" style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.28);">View Sample Audits</a>
           </div>
-          <div class="hero-trust-row">
+          <div class="hero-metrics">
             <div>
-              <div class="metric-num">$49–$79</div>
-              <div class="metric-label">Sub-$30K screening &amp; live audit</div>
+              <div class="hero-metric-val">$49–$79</div>
+              <div class="hero-metric-lbl">vs $268–$600 legacy agencies</div>
             </div>
             <div>
-              <div class="metric-num">SHA-256</div>
-              <div class="metric-label">Hash-chained evidence log</div>
+              <div class="hero-metric-val">70+</div>
+              <div class="hero-metric-lbl">Languages live translation</div>
             </div>
             <div>
-              <div class="metric-num">&lt;82%</div>
-              <div class="metric-label">Auto-routes to human QC review</div>
+              <div class="hero-metric-val">60 sec</div>
+              <div class="hero-metric-lbl">Verified audit certificate</div>
             </div>
           </div>
         </div>
 
-        <figure class="hero-media" style="margin:0;">
-          <img src="./assets/hero-factory.jpg" alt="Quality supervisor using a smartphone camera to inspect stacked export shipping cartons inside an apparel warehouse">
-          <figcaption class="hero-media-caption">
-            <span>Zero-install mobile web link • Tirupur / Shenzhen / HCMC</span>
-            <code>CHALLENGE: VS-1041-8K2M</code>
+        <figure class="hero-media">
+          <img src="./assets/hero-factory.jpg" alt="Quality supervisor using a smartphone to verify export cartons on kuchbhi">
+          <figcaption class="hero-media-cap">
+            <span>Zero-install mobile &amp; desktop browser workflow</span>
+            <span class="mono" style="color:#6ee7b7;">kuchbhi • SHA-256 Live</span>
           </figcaption>
         </figure>
       </div>
 
-      <!-- 6 Hardened Safeguards Grid -->
+      <!-- Explore Pages -->
       <div class="section-block">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Built Around Real Factory Failure Modes</span>
-            <h2>Every weak point solved directly in product architecture</h2>
+            <span class="section-kicker">Navigate kuchbhi</span>
+            <h2>Everything in one fast, mobile-ready workspace</h2>
           </div>
-          <span class="badge badge-info" id="ai-mode-badge">Engine: Checking...</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-share-link">Copy Share Link</button>
         </div>
 
-        <div class="safeguard-grid">
-          <article class="safeguard-item">
-            <span class="safeguard-idx">01 / FRAUD DEFENSE</span>
-            <h3>Anti-Spoof Challenge &amp; Cut Monitor</h3>
-            <p class="safeguard-problem">Weakness: Golden sample swaps, fake GPS, video cuts.</p>
-            <p class="safeguard-solution">Live handwritten challenge code, no-cut session heartbeat, tab-switch counter, and SHA-256 chained evidence digests.</p>
-          </article>
-          <article class="safeguard-item">
-            <span class="safeguard-idx">02 / CAMERA LIMITS</span>
-            <h3>Visual-First Scope &amp; Tool Check</h3>
-            <p class="safeguard-problem">Weakness: Phones can't test tensile, GSM, or lab safety.</p>
-            <p class="safeguard-solution">Narrowed to Apparel, Homeware, Retail Packaging &amp; Light Checks with ruler/scale prompts. Auto-blocks hazardous lab claims.</p>
-          </article>
-          <article class="safeguard-item">
-            <span class="safeguard-idx">03 / FACTORY REALITY</span>
-            <h3>4G Low-Bandwidth &amp; Noise Mode</h3>
-            <p class="safeguard-problem">Weakness: Weak signal, dim light, factory resistance.</p>
-            <p class="safeguard-solution">Audio-first guidance in EN, Hinglish, Hindi, Mandarin &amp; Vietnamese, offline macro queue, high-contrast UI, and fast-payment incentive.</p>
-          </article>
-          <article class="safeguard-item">
-            <span class="safeguard-idx">04 / LIABILITY &amp; TRUST</span>
-            <h3>Mandatory Human QC Escalation</h3>
-            <p class="safeguard-problem">Weakness: Blind AI PASS on $100K shipment destroys trust.</p>
-            <p class="safeguard-solution">Positioned for sub-$30K orders. Any &lt;82% confidence finding, feed drop, or borderline AQL routes to a $29 3-min defect reel sign-off.</p>
-          </article>
-          <article class="safeguard-item">
-            <span class="safeguard-idx">05 / REAL UNIT ECONOMICS</span>
-            <h3>Honest All-In Margin Model</h3>
-            <p class="safeguard-problem">Weakness: API-only math hides TURN, retries, and QC cost.</p>
-            <p class="safeguard-solution">Interactive COGS waterfall includes TURN relay, egress, 1.6× retry buffer, Stripe fees, support, and human escalation across China/VN/IN.</p>
-          </article>
-          <article class="safeguard-item">
-            <span class="safeguard-idx">06 / ZERO LOCK-IN</span>
-            <h3>Deterministic AQL &amp; AI Adapter</h3>
-            <p class="safeguard-problem">Weakness: Model hallucinations &amp; API pricing shocks.</p>
-            <p class="safeguard-solution">ISO 2859-1 sample size &amp; Ac/Re math runs purely in deterministic code. Pluggable AI adapter works live or via calibrated fallback.</p>
-          </article>
+        <div class="portal-grid">
+          <a href="#buyer" class="portal-card">
+            <div class="portal-icon" style="background:linear-gradient(135deg,#059669,#047857);">🎥</div>
+            <h3>Contact the Buyer</h3>
+            <p>Live video call with built-in AI co-pilot, unlimited messaging, and real-time AI-photo detection alerts.</p>
+            <span class="portal-cta">Start Video &amp; Chat →</span>
+          </a>
+          <a href="#about" class="portal-card">
+            <div class="portal-icon" style="background:linear-gradient(135deg,#0284c7,#0369a1);">📊</div>
+            <h3>About &amp; Business Plan</h3>
+            <p>Market size ($10.6B–$16.2B PSI), research blueprint, pricing tiers, honest unit economics, and system limits.</p>
+            <span class="portal-cta">Explore Full Details →</span>
+          </a>
+          <a href="#audits" class="portal-card">
+            <div class="portal-icon" style="background:linear-gradient(135deg,#0c1624,#334155);">🛡️</div>
+            <h3>Audits &amp; Certificates</h3>
+            <p>Inspect 4 real sample shipments, run ISO 2859-1 AQL plans, and verify tamper-proof SHA-256 hash chains.</p>
+            <span class="portal-cta">Open Shipments →</span>
+          </a>
+          <a href="#contact" class="portal-card">
+            <div class="portal-icon" style="background:linear-gradient(135deg,#d97706,#b45309);">✉️</div>
+            <h3>Contact Us</h3>
+            <p>Example team contacts, support hours, factory onboarding help, and an instant working inquiry form.</p>
+            <span class="portal-cta">Reach Out →</span>
+          </a>
         </div>
       </div>
 
-      <!-- Interactive Landing AQL Calculator + Comparison Table -->
+      <!-- How kuchbhi Works -->
+      <div class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">4-Step Workflow</span>
+            <h2>How kuchbhi protects both buyer &amp; factory</h2>
+          </div>
+        </div>
+        <div class="step-grid-4">
+          <div class="how-card">
+            <span class="how-num">STEP 01</span>
+            <h3>Create PO &amp; Challenge</h3>
+            <p>Buyer enters lot size &amp; AQL tolerances. kuchbhi auto-picks random cartons and generates a live handwritten challenge code.</p>
+          </div>
+          <div class="how-card">
+            <span class="how-num">STEP 02</span>
+            <h3>Live Video Call + AI</h3>
+            <p>Factory joins on any phone browser — no app needed. Built-in AI guides checks in Hinglish, Hindi, English, Mandarin, or Vietnamese.</p>
+          </div>
+          <div class="how-card">
+            <span class="how-num">STEP 03</span>
+            <h3>AI Photo Fraud Shield</h3>
+            <p>Every photo shared in chat is scanned instantly for AI generator metadata &amp; pixel artifacts — alerting buyers immediately.</p>
+          </div>
+          <div class="how-card">
+            <span class="how-num">STEP 04</span>
+            <h3>Verified AQL Certificate</h3>
+            <p>Deterministic ISO 2859-1 math + SHA-256 hash chain publish a clean certificate. Risky orders route to Human QC sign-off.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instant AQL Calculator -->
       <div class="section-block split-grid">
         <div class="surface surface-pad">
-          <span class="section-kicker">Try Instant Deterministic Engine</span>
-          <h2 style="font-size:1.3rem; margin-bottom:6px;">ISO 2859-1 AQL Sample Calculator</h2>
-          <p style="font-size:0.86rem; color:var(--text-secondary); margin:0 0 16px;">Zero LLM math. Exact ANSI/ASQ Z1.4 General Level II lookup.</p>
+          <span class="section-kicker">Try Live Calculator</span>
+          <h2 style="font-size:1.35rem; margin-bottom:6px;">ISO 2859-1 AQL Sample Calculator</h2>
+          <p style="font-size:0.86rem; color:var(--text-secondary); margin:0 0 16px;">Deterministic ANSI/ASQ Z1.4 General Level II lookup — zero AI guessing on math.</p>
           <div class="form-grid">
             <div class="field">
               <label for="calc-lot">Order Lot Size (units)</label>
@@ -181,7 +231,7 @@
               </select>
             </div>
           </div>
-          <div class="calc-results-bar" id="landing-aql-output">
+          <div class="calc-results-bar">
             <div class="calc-stat"><div class="val" id="res-code">K</div><div class="lbl">Code Letter</div></div>
             <div class="calc-stat"><div class="val" id="res-sample">125</div><div class="lbl">Sample Units</div></div>
             <div class="calc-stat"><div class="val" id="res-major">7 / 8</div><div class="lbl">Major Ac / Re</div></div>
@@ -190,95 +240,344 @@
         </div>
 
         <div class="surface surface-pad">
-          <span class="section-kicker">Positioning Matrix</span>
-          <h2 style="font-size:1.3rem; margin-bottom:12px;">Why VeriSight Hardened Beats Raw AI &amp; Legacy Agencies</h2>
-          <div tabindex="0" role="region" aria-labelledby="compare-caption" class="table-wrapper" style="border-radius:var(--radius-sm);">
-            <table class="data-table responsive-stack">
-              <caption id="compare-caption" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">Comparison of Legacy Agencies, Raw AI Wrappers, and VeriSight Hardened OS</caption>
-              <thead>
-                <tr>
-                  <th>Factor</th>
-                  <th>Legacy Agencies</th>
-                  <th>Raw AI Wrapper</th>
-                  <th>VeriSight Hardened</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th>Cost / Visit</th>
-                  <td data-label="Legacy">$268–$600 (CN) / $100–$180 (IN)</td>
-                  <td data-label="Raw AI">$49–$79</td>
-                  <td data-label="VeriSight"><strong>$49 Screening / $79 Live</strong></td>
-                </tr>
-                <tr>
-                  <th>Fraud Control</th>
-                  <td data-label="Legacy">Physical presence</td>
-                  <td data-label="Raw AI">Weak (swap/spoof risk)</td>
-                  <td data-label="VeriSight">Challenge + SHA-256 + cut log</td>
-                </tr>
-                <tr>
-                  <th>Turnaround</th>
-                  <td data-label="Legacy">24–72 hrs PDF</td>
-                  <td data-label="Raw AI">Instant (unverified)</td>
-                  <td data-label="VeriSight">60s draft / 1h human sign-off</td>
-                </tr>
-                <tr>
-                  <th>Sub-$30K Fit</th>
-                  <td data-label="Legacy">Often skipped (too costly)</td>
-                  <td data-label="Raw AI">High false-PASS risk</td>
-                  <td data-label="VeriSight"><strong>Core wedge + escalation</strong></td>
-                </tr>
-                <tr>
-                  <th>Lab / PVoC</th>
-                  <td data-label="Legacy">Accredited ISO 17020</td>
-                  <td data-label="Raw AI">Overclaims capability</td>
-                  <td data-label="VeriSight">Explicitly blocked &amp; disclosed</td>
-                </tr>
-              </tbody>
-            </table>
+          <span class="section-kicker">Free vs Premium Messaging</span>
+          <h2 style="font-size:1.35rem; margin-bottom:10px;">Why buyers &amp; exporters upgrade</h2>
+          <ul class="price-list" style="font-size:0.9rem;">
+            <li><strong>Unlimited text messaging</strong> on every plan — never pay to talk to your buyer.</li>
+            <li><strong>Real-time AI Photo Detection</strong> built directly into chat to stop fake or AI-edited sample photos.</li>
+            <li><strong>Free plan includes 3 photo shares</strong> so you can test the AI scanner immediately.</li>
+            <li><strong>Premium unlocks unlimited photo shares</strong>, deeper forensic reports, HD recorded video calls, and full SHA-256 export certificates.</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;">
+            <a href="#buyer" class="btn btn-primary btn-sm">Try Photo AI Scanner Now</a>
+            <button type="button" class="btn btn-amber btn-sm" data-open-premium>See Premium Plans</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ VIEW 2: BUYER AUDITS COMMAND CENTER ============ -->
-    <section id="view-audits" class="view-section" hidden aria-label="Inspection Audits">
+    <!-- ============ PAGE 2: ABOUT & SYSTEM DETAILS ============ -->
+    <section id="view-about" class="view-section" hidden aria-label="About kuchbhi">
+      <div class="back-bar">
+        <button type="button" class="back-btn" data-back>← Back to Home</button>
+        <span class="breadcrumb-text">Home / About</span>
+      </div>
+
       <div class="page-header">
         <div>
-          <span class="section-kicker">Buyer Command Center</span>
+          <span class="section-kicker">System Architecture &amp; Business Research</span>
+          <h1>About kuchbhi</h1>
+          <p class="page-subtitle">Built from late-2026 global AI &amp; Pre-Shipment Inspection (PSI) research: replacing costly manual visits with verifiable live video, AI co-pilots, and honest unit economics.</p>
+        </div>
+        <a href="#buyer" class="btn btn-primary btn-sm">Open Buyer Call →</a>
+      </div>
+
+      <div class="stats-grid-4">
+        <div class="stat-card">
+          <div class="stat-val">$26.26T</div>
+          <div class="stat-lbl">Global merchandise trade (WTO 2025)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">$441.8B</div>
+          <div class="stat-lbl">India FY 2025–26 merchandise exports</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">$10.6B–$16.2B</div>
+          <div class="stat-lbl">Global PSI market (8.6% CAGR India)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">74%–91%</div>
+          <div class="stat-lbl">Savings vs China agency man-day rates</div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h2 style="font-size:1.35rem; margin-bottom:14px;">6 Real-World Problems Solved by kuchbhi</h2>
+        <div class="safeguard-grid">
+          <article class="safeguard-item">
+            <span class="badge badge-pass" style="width:fit-content;">01 / FRAUD SHIELD</span>
+            <h3>AI Photo Alert + Anti-Spoof</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Chat scans shared images for AI generator metadata &amp; pixel anomalies, while live video enforces handwritten challenge codes &amp; SHA-256 hash chains.</p>
+          </article>
+          <article class="safeguard-item">
+            <span class="badge badge-info" style="width:fit-content;">02 / CAMERA LIMITS</span>
+            <h3>Visual-First Niche Scope</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Focuses on Apparel, Homeware, Retail Boxes &amp; Light Electronics with ruler/scale prompts. Explicitly blocks chemical/PVoC lab claims.</p>
+          </article>
+          <article class="safeguard-item">
+            <span class="badge badge-warn" style="width:fit-content;">03 / FACTORY REALITY</span>
+            <h3>4G Low-Bandwidth &amp; Voice</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Works in dim lighting, loud floors, and weak networks with multilingual guidance (EN, Hinglish, Hindi, Mandarin, Vietnamese).</p>
+          </article>
+          <article class="safeguard-item">
+            <span class="badge badge-fail" style="width:fit-content;">04 / LIABILITY</span>
+            <h3>Human QC Escalation</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Positioned for sub-$30K orders. Any low-confidence finding, feed drop, or borderline AQL auto-routes to Human QC sign-off before PASS.</p>
+          </article>
+          <article class="safeguard-item">
+            <span class="badge badge-neutral" style="width:fit-content;">05 / REAL MARGINS</span>
+            <h3>Honest All-In Economics</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Models real TURN relay, storage/egress, 1.6× retry buffer, Stripe fees, support, and human QC cost — not just raw API token estimates.</p>
+          </article>
+          <article class="safeguard-item">
+            <span class="badge badge-info" style="width:fit-content;">06 / DETERMINISTIC</span>
+            <h3>Zero LLM Math Errors</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">All ISO 2859-1 (ANSI/ASQ Z1.4) sample sizes and Accept/Reject thresholds run strictly in deterministic code, never LLM guesses.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Business Pricing Tiers -->
+      <div class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Business Model (Hybrid Capacity)</span>
+            <h2>Transparent Pricing Plans</h2>
+          </div>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <span class="badge badge-neutral" style="width:fit-content;">STARTER</span>
+            <div class="price-num">Free <span style="font-size:0.85rem; font-weight:500; color:var(--text-muted);">/ forever</span></div>
+            <ul class="price-list">
+              <li>Unlimited text chat with buyers</li>
+              <li><strong>3 shared photos</strong> with AI-photo scan</li>
+              <li>Live video call preview &amp; AQL calculator</li>
+              <li>Sample audit certificate viewer</li>
+            </ul>
+            <a href="#buyer" class="btn btn-secondary btn-sm">Start Free</a>
+          </div>
+          <div class="pricing-card featured">
+            <span class="badge badge-pass" style="width:fit-content;">POPULAR • PRO</span>
+            <div class="price-num">$29 <span style="font-size:0.85rem; font-weight:500; color:var(--text-muted);">/ mo (or ₹2,499)</span></div>
+            <ul class="price-list">
+              <li><strong>Unlimited photo shares</strong> in buyer chat</li>
+              <li>Full forensic AI metadata &amp; pixel reports</li>
+              <li>Unlimited video calls with AI co-pilot</li>
+              <li>Exportable SHA-256 verified certificates</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-sm" data-open-premium>Unlock Pro Now</button>
+          </div>
+          <div class="pricing-card">
+            <span class="badge badge-info" style="width:fit-content;">ENTERPRISE / INSPECTION</span>
+            <div class="price-num">$499 <span style="font-size:0.85rem; font-weight:500; color:var(--text-muted);">/ mo (10 audits)</span></div>
+            <ul class="price-list">
+              <li>Full Growth SaaS ($49.90 effective / audit)</li>
+              <li>Multi-SKU audits + Human QC sign-off add-on</li>
+              <li>Brand Scale option: $2,499/mo (60 audits)</li>
+              <li>Pay-As-You-Go: $79/audit on demand</li>
+            </ul>
+            <a href="#contact" class="btn btn-dark btn-sm">Talk to Sales</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Honest Unit Economics Simulator -->
+      <div class="section-block surface surface-pad">
+        <span class="section-kicker">Interactive Diligence Model</span>
+        <h2 style="font-size:1.3rem; margin-bottom:14px;">Honest All-In Unit Economics Calculator</h2>
+        <div class="split-grid">
+          <div>
+            <div class="form-grid" style="grid-template-columns:1fr; gap:10px;">
+              <div class="field">
+                <label for="econ-country">Sourcing Region (Agency Baseline)</label>
+                <select id="econ-country" class="select">
+                  <option value="china" selected>China ($268–$450/day agency)</option>
+                  <option value="vietnam">Vietnam ($249–$420/day agency)</option>
+                  <option value="india">India ($100–$220/day local ISO)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="econ-tier">Pricing Tier</label>
+                <select id="econ-tier" class="select">
+                  <option value="screening">Pre-Check Screening ($49/audit)</option>
+                  <option value="payg" selected>Pay-As-You-Go ($79/audit)</option>
+                  <option value="growth">Growth SaaS ($499 / 10 audits)</option>
+                  <option value="enterprise">Brand Scale ($2,499 / 60 audits)</option>
+                </select>
+              </div>
+            </div>
+            <div style="margin-top:14px;">
+              <div class="range-row">
+                <div class="range-head"><label for="econ-duration">Inspection Duration</label><span class="mono" id="val-duration">45 min</span></div>
+                <input type="range" id="econ-duration" min="15" max="90" step="5" value="45">
+              </div>
+              <div class="range-row">
+                <div class="range-head"><label for="econ-translation">Active Translation</label><span class="mono" id="val-translation">15 min</span></div>
+                <input type="range" id="econ-translation" min="0" max="60" step="5" value="15">
+              </div>
+              <div class="range-row">
+                <div class="range-head"><label for="econ-retry">Retry Buffer</label><span class="mono" id="val-retry">1.6×</span></div>
+                <input type="range" id="econ-retry" min="1.0" max="3.0" step="0.1" value="1.6">
+              </div>
+              <div class="range-row">
+                <div class="range-head"><label for="econ-escalation">Human QC Escalation</label><span class="mono" id="val-escalation">28%</span></div>
+                <input type="range" id="econ-escalation" min="0" max="100" step="2" value="28">
+              </div>
+              <label style="display:flex; align-items:center; gap:8px; font-size:0.84rem; cursor:pointer;">
+                <input type="checkbox" id="econ-lowbw"> 4G Low-Bandwidth Keyframe Mode
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <div class="calc-results-bar" style="grid-template-columns:repeat(3,1fr); margin:0 0 14px; padding:0; border:0;">
+              <div class="calc-stat"><div class="val" id="econ-api-margin">97.4%</div><div class="lbl">Raw API (<span id="econ-api-cogs">$2.07</span>)</div></div>
+              <div class="calc-stat" style="background:var(--accent-soft);"><div class="val" id="econ-honest-margin" style="color:var(--accent);">87.0%</div><div class="lbl">All-In (<span id="econ-allin-cogs">$10.27</span>)</div></div>
+              <div class="calc-stat"><div class="val" id="econ-buyer-savings">74.4%</div><div class="lbl" id="econ-savings-usd">Saves $230</div></div>
+            </div>
+            <div id="econ-warning" class="notice-box notice-warn" style="margin-bottom:12px;" hidden></div>
+            <div id="econ-waterfall"></div>
+            <p class="mono" id="econ-region-note" style="font-size:0.74rem; color:var(--text-muted); margin:10px 0 0;"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-box notice-info" style="margin-top:20px;">
+        <strong>Scope &amp; Regulatory Boundary:</strong> kuchbhi covers visual workmanship, printed labels, packaging count, and live operator-assisted tool checks. It does <strong>not</strong> replace government-mandated PVoC conformity programs, ISO/IEC 17020 Letter-of-Credit mandates, chemical/food-contact leaching labs, or destructive electrical safety testing. Data benchmarks referenced from the founder's late-2026 research blueprint (WTO, Fact.MR, ICONIQ, SaaS Capital, Google AI Studio API rates).
+      </div>
+    </section>
+
+    <!-- ============ PAGE 3: CONTACT THE BUYER (VIDEO CALL + AI CHAT) ============ -->
+    <section id="view-buyer" class="view-section" hidden aria-label="Contact the Buyer">
+      <div class="back-bar">
+        <button type="button" class="back-btn" data-back>← Back to Home</button>
+        <span class="breadcrumb-text">Home / Contact the Buyer</span>
+      </div>
+
+      <div class="page-header">
+        <div>
+          <span class="section-kicker">Core Live Experience • Video + Built-in AI</span>
+          <h1>Contact the Buyer</h1>
+          <p class="page-subtitle">Talk directly with your buyer via live video call with AI co-pilot guidance. Unlimited text messaging + real-time AI-generated photo detection alerts.</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <select id="buyer-lang-select" class="select" style="width:165px;" aria-label="AI Co-Pilot language">
+            <option value="hinglish" selected>AI: Hinglish</option>
+            <option value="en">AI: English</option>
+            <option value="hi">AI: हिन्दी</option>
+            <option value="zh">AI: 中文</option>
+            <option value="vi">AI: Tiếng Việt</option>
+          </select>
+          <button type="button" class="btn btn-amber btn-sm" id="btn-buyer-upgrade" data-open-premium>Unlock Unlimited Photos</button>
+        </div>
+      </div>
+
+      <div class="buyer-hub">
+        <!-- LEFT: LIVE VIDEO CALL + IN-BUILT AI CO-PILOT -->
+        <div class="video-stage">
+          <div class="video-viewport">
+            <img src="./assets/buyer-call.jpg" alt="Remote sourcing buyer on video call" class="video-remote" id="remote-buyer-img">
+            <div class="video-hud-top">
+              <span class="hud-pill"><span class="live-dot" id="call-status-dot"></span> <span id="call-status-text">Buyer Ready • Standby</span></span>
+              <span class="hud-pill" id="call-timer">00:00</span>
+              <span class="hud-pill" id="call-challenge-code">CODE: KB-4821</span>
+            </div>
+            <div class="video-hud-bottom" id="call-caption">
+              <strong>Meera Kapoor</strong> (Northline Apparel, UK) • PO-88402
+            </div>
+            <div class="video-pip" title="Your live camera feed">
+              <video id="my-call-video" autoplay playsinline muted hidden></video>
+              <img id="my-call-placeholder" src="./assets/carton-sample.jpg" alt="Factory camera preview">
+            </div>
+          </div>
+
+          <div class="call-controls">
+            <div class="call-btn-group">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-start-call">Start Video Call</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-toggle-mic" disabled style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.2);">Mic On</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-toggle-cam" disabled style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.2);">Cam On</button>
+              <button type="button" class="btn btn-danger btn-sm" id="btn-end-call" hidden>End Call</button>
+            </div>
+            <span class="mono" style="font-size:0.72rem; color:#94a3b8;" id="call-cam-note">Uses real webcam if allowed, else factory preview</span>
+          </div>
+
+          <div class="ai-copilot-box">
+            <div class="ai-copilot-head">
+              <strong style="color:#7dd3fc;">✨ Built-in AI Call Co-Pilot</strong>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;">
+                <button type="button" class="btn btn-sm btn-ocean" id="btn-ai-next-step" style="min-height:29px; font-size:0.76rem;">Next Step</button>
+                <button type="button" class="btn btn-sm btn-secondary" id="btn-ai-speak" style="min-height:29px; font-size:0.76rem; background:rgba(255,255,255,0.08); color:#fff; border-color:rgba(255,255,255,0.2);">Speak Aloud</button>
+              </div>
+            </div>
+            <div class="ai-copilot-msg" id="ai-copilot-text">
+              Poore stacked lot par camera dheere ghumaiye taaki kam se kam 80% ready cartons dikhein.
+            </div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; font-size:0.74rem; color:#94a3b8;">
+              <span id="ai-alert-summary">AI Photo Alerts triggered in chat: <strong style="color:#fca5a5;" id="ai-alert-count">0</strong></span>
+              <a href="#audits" style="color:#6ee7b7; text-decoration:none; font-weight:600;">Open AQL Certificate →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: UNLIMITED MESSAGING + AI PHOTO SCANNER -->
+        <div class="chat-panel">
+          <div class="chat-header">
+            <div>
+              <strong style="font-size:0.95rem;">Buyer ↔ Supplier Chat</strong>
+              <div style="font-size:0.74rem; color:var(--text-muted);">
+                Messages: <strong style="color:var(--accent);">∞ Unlimited</strong> • AI Photo Scanner: <strong style="color:var(--ocean);">ON</strong>
+              </div>
+            </div>
+            <select id="chat-role-select" class="select" style="width:140px; min-height:32px; font-size:0.78rem;" aria-label="Send message as">
+              <option value="supplier" selected>Send as Supplier</option>
+              <option value="buyer">Send as Buyer</option>
+            </select>
+          </div>
+
+          <div class="photo-limit-bar" id="photo-limit-bar">
+            <span id="photo-limit-text">Free Plan: <strong>0 / 3</strong> shared photos used <span class="limit-meter"><span class="limit-meter-fill" id="photo-limit-fill" style="width:0%;"></span></span></span>
+            <button type="button" class="btn btn-amber btn-sm" style="min-height:26px; padding:0 10px; font-size:0.72rem;" data-open-premium>Go Premium</button>
+          </div>
+
+          <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+          <div class="chat-sample-bar">
+            <span>Quick test AI scanner:</span>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-test-real-photo" style="min-height:26px; padding:0 9px; font-size:0.72rem;">+ Sample Real Photo</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-test-ai-photo" style="min-height:26px; padding:0 9px; font-size:0.72rem; color:var(--danger); border-color:#fca5a5;">+ Sample AI Photo</button>
+          </div>
+
+          <form class="chat-composer" id="chat-form">
+            <input type="file" id="chat-photo-input" accept="image/*" hidden>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-attach-photo" title="Upload & scan photo for AI" style="min-height:40px;">📷 Photo</button>
+            <input type="text" id="chat-text-input" class="input" placeholder="Type unlimited message…" autocomplete="off">
+            <button type="submit" class="btn btn-primary btn-sm" style="min-height:40px;">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 4: AUDITS & SHIPMENTS ============ -->
+    <section id="view-audits" class="view-section" hidden aria-label="Inspection Audits">
+      <div class="back-bar">
+        <button type="button" class="back-btn" data-back>← Back to Home</button>
+        <span class="breadcrumb-text">Home / Audits</span>
+      </div>
+
+      <div class="page-header">
+        <div>
+          <span class="section-kicker">Tamper-Evident Records</span>
           <h1>Purchase Order Inspections</h1>
-          <p class="page-subtitle">Manage active screenings, launch factory links, and monitor automatic human QC escalations across India, Vietnam, and China.</p>
+          <p class="page-subtitle">Pre-loaded sample shipments across India, Vietnam, and China. Create a new PO or open any verified SHA-256 certificate.</p>
         </div>
-        <button type="button" class="btn btn-primary" id="audits-new-btn">+ Create Inspection</button>
-      </div>
-
-      <div class="kpi-strip" id="audits-kpis">
-        <div class="kpi-tile">
-          <div class="kpi-label">Total Inspections</div>
-          <div class="kpi-val" id="kpi-total">0</div>
-          <div class="kpi-sub">Active &amp; archived POs</div>
-        </div>
-        <div class="kpi-tile">
-          <div class="kpi-label">Escalated to Human QC</div>
-          <div class="kpi-val" id="kpi-escalated" style="color:var(--warn);">0</div>
-          <div class="kpi-sub">Low conf / &gt;$30K / feed cut</div>
-        </div>
-        <div class="kpi-tile">
-          <div class="kpi-label">Verified Pass</div>
-          <div class="kpi-val" id="kpi-passed" style="color:var(--accent);">0</div>
-          <div class="kpi-sub">Cleared within visual scope</div>
-        </div>
-        <div class="kpi-tile">
-          <div class="kpi-label">Blocked / Failed AQL</div>
-          <div class="kpi-val" id="kpi-failed" style="color:var(--danger);">0</div>
-          <div class="kpi-sub">70% balance held</div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-demo">Reset Demo</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-open-new-audit">+ New Inspection</button>
         </div>
       </div>
 
-      <div class="toolbar">
-        <div class="toolbar-group">
-          <input type="search" id="audits-search" class="input" placeholder="Search PO, factory, city, ID..." style="width:260px;">
-          <select id="audits-filter" class="select" style="width:190px;">
+      <div class="stats-grid-4">
+        <div class="stat-card"><div class="stat-val" id="kpi-total">4</div><div class="stat-lbl">Total Shipments</div></div>
+        <div class="stat-card"><div class="stat-val" id="kpi-escalated" style="color:var(--warn);">2</div><div class="stat-lbl">Escalated (Human QC)</div></div>
+        <div class="stat-card"><div class="stat-val" id="kpi-passed" style="color:var(--accent);">1</div><div class="stat-lbl">Verified Pass</div></div>
+        <div class="stat-card"><div class="stat-val" id="kpi-failed" style="color:var(--danger);">1</div><div class="stat-lbl">Failed / Held</div></div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <input type="search" id="audits-search" class="input" placeholder="Search PO, factory, city…" style="width:240px;">
+          <select id="audits-filter" class="select" style="width:185px;">
             <option value="all">All Statuses</option>
             <option value="in_progress">In Progress</option>
             <option value="escalated">Escalated (Human QC)</option>
@@ -286,19 +585,18 @@
             <option value="verified_fail">Verified Fail</option>
           </select>
         </div>
-        <span class="mono" style="font-size:0.78rem; color:var(--text-muted);" id="audits-count-label">Showing 0 records</span>
+        <span class="mono" id="audits-count-label" style="font-size:0.78rem; color:var(--text-muted);"></span>
       </div>
 
-      <div tabindex="0" role="region" aria-labelledby="audits-table-caption" class="table-wrapper">
+      <div tabindex="0" role="region" aria-labelledby="audits-cap" class="table-wrapper">
         <table class="data-table responsive-stack">
-          <caption id="audits-table-caption" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">All Purchase Order Inspections</caption>
+          <caption id="audits-cap" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">Purchase Order Inspections</caption>
           <thead>
             <tr>
               <th>Inspection / PO</th>
-              <th>Factory &amp; Region</th>
+              <th>Factory &amp; City</th>
               <th>Order Value</th>
               <th>AQL Plan</th>
-              <th>Integrity</th>
               <th>Status</th>
               <th>Actions</th>
             </tr>
@@ -308,271 +606,112 @@
       </div>
     </section>
 
-    <!-- ============ VIEW 3: FACTORY FLOOR MOBILE APP ============ -->
-    <section id="view-floor" class="view-section" hidden aria-label="Factory Floor Mobile App">
-      <div class="page-header">
-        <div>
-          <span class="section-kicker">Zero-Install Factory Floor Client</span>
-          <h1>Live Guided Inspection</h1>
-          <p class="page-subtitle">Designed for dim lighting, noisy factory floors, and spotty 4G networks. Supports live webcam/phone camera or realistic simulator.</p>
-        </div>
-        <div class="toolbar-group">
-          <select id="floor-inspection-select" class="select" style="min-width:250px;" aria-label="Select active inspection"></select>
-          <select id="floor-lang-select" class="select" style="width:170px;" aria-label="Guidance language">
-            <option value="hinglish">Hinglish</option>
-            <option value="en">English</option>
-            <option value="hi">हिन्दी (Hindi)</option>
-            <option value="zh">中文 (Mandarin)</option>
-            <option value="vi">Tiếng Việt</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="incentive-banner" id="floor-incentive">
-        <span><strong>Factory Fast-Release Incentive:</strong> Complete this clean visual check to unlock buyer balance payment review within <strong>24 hours</strong> — no 3-day agency wait.</span>
-        <span class="mono" id="floor-challenge-badge" style="font-weight:700;">VS-XXXX</span>
-      </div>
-
-      <div class="integrity-strip">
-        <span class="badge badge-pass" id="strip-chain">SHA-256 Chain Active</span>
-        <span class="badge badge-info" id="strip-gps">GPS: Pending</span>
-        <span class="badge badge-neutral" id="strip-cuts">Feed Cuts: 0</span>
-        <span class="badge badge-neutral" id="strip-tabs">Tab Switches: 0</span>
-        <label class="badge badge-neutral" style="cursor:pointer;">
-          <input type="checkbox" id="toggle-low-bw" style="margin:0;"> 4G Low-Bandwidth Mode
-        </label>
-        <label class="badge badge-neutral" style="cursor:pointer;">
-          <input type="checkbox" id="toggle-high-contrast" style="margin:0;"> High-Contrast Lighting
-        </label>
-      </div>
-
-      <div class="floor-layout">
-        <div>
-          <div class="camera-stage" id="camera-stage">
-            <video id="live-video" autoplay playsinline muted hidden></video>
-            <img id="sim-frame" class="sim-frame" src="./assets/carton-sample.jpg" alt="Simulated factory camera view showing shipping carton with barcode and handwritten challenge strip">
-            <div class="camera-reticle" aria-hidden="true"></div>
-            <div class="camera-hud-top">
-              <span class="hud-pill" id="hud-mode">SIMULATOR • LIVE GUARD</span>
-              <span class="hud-pill challenge" id="hud-challenge">WRITE: VS-XXXX</span>
-            </div>
-            <div class="camera-hud-bottom">
-              <span id="hud-guidance-text">Hold handwritten challenge code next to shipping mark.</span>
-              <button type="button" class="btn btn-sm btn-secondary" id="btn-speak-guidance" style="min-height:28px; padding:0 9px; font-size:0.74rem;">Speak</button>
-            </div>
-          </div>
-
-          <div class="camera-controls">
-            <button type="button" class="btn btn-dark btn-sm" id="btn-toggle-camera">Enable Real Camera</button>
-            <button type="button" class="btn btn-secondary btn-sm" id="btn-switch-sim-scene">Switch Demo Scene</button>
-            <button type="button" class="btn btn-secondary btn-sm" id="btn-sim-feed-cut">Simulate 4G Drop (Anti-Spoof Test)</button>
-            <button type="button" class="btn btn-secondary btn-sm" id="btn-verify-gps">Anchor GPS</button>
-            <button type="button" class="btn btn-primary btn-sm" id="btn-finalize-audit">Finalize Audit → Certificate</button>
-          </div>
-
-          <div id="offline-queue-box" class="queue-box" hidden>
-            <strong>Offline / 4G Low-Bandwidth Queue:</strong> <span id="offline-queue-count">0</span> macro frame(s) stored locally awaiting upload.
-            <button type="button" class="btn btn-sm btn-dark" id="btn-sync-queue" style="margin-left:10px; min-height:28px;">Sync Now</button>
-          </div>
-
-          <div class="surface surface-pad" style="margin-top:16px;">
-            <h3 style="font-size:1rem; margin-bottom:6px;">Log Live Evidence Frame (Cryptographically Signed)</h3>
-            <p style="font-size:0.82rem; color:var(--text-secondary); margin:0 0 12px;">Every capture computes a SHA-256 digest chained to the previous frame and runs AI confidence checking.</p>
-            <div class="form-grid">
-              <div class="field">
-                <label for="ev-type">Capture Type</label>
-                <select id="ev-type" class="select">
-                  <option value="challenge">Anti-Spoof Challenge Code</option>
-                  <option value="tool_check">Tool Check (Ruler / Scale / Barcode)</option>
-                  <option value="pass_sample">Clean Sample Unit (Pass)</option>
-                  <option value="defect">Defect Flagged</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="ev-severity">Severity (if Defect)</label>
-                <select id="ev-severity" class="select">
-                  <option value="none">None</option>
-                  <option value="minor">Minor</option>
-                  <option value="major">Major</option>
-                  <option value="critical">Critical</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="ev-lighting">Ambient Lighting</label>
-                <select id="ev-lighting" class="select">
-                  <option value="good">Good Daylight / Bench LED</option>
-                  <option value="dim">Dim Warehouse Corner</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="ev-carton">Selected Carton #</label>
-                <input type="number" id="ev-carton" class="input mono" placeholder="e.g. 27">
-              </div>
-              <div class="field field-full">
-                <label for="ev-note">Observation / Inspector Note</label>
-                <textarea id="ev-note" class="textarea" placeholder="e.g. Care label stitched slightly crooked next to steel mm ruler; barcode scans OK."></textarea>
-              </div>
-            </div>
-            <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
-              <button type="button" class="btn btn-secondary btn-sm" id="btn-run-ai-check">Analyze with AI Adapter</button>
-              <button type="button" class="btn btn-primary btn-sm" id="btn-capture-evidence">Sign &amp; Append Evidence</button>
-            </div>
-            <div id="ai-analysis-preview" class="notice-box notice-info" style="margin-top:12px;" hidden></div>
-          </div>
-        </div>
-
-        <aside class="surface surface-pad">
-          <h3 style="font-size:1rem;">Guided Inspection Steps</h3>
-          <p style="font-size:0.8rem; color:var(--text-muted); margin:4px 0 8px;">Tap a step to show visual + voice guidance on the HUD.</p>
-          <div class="step-list" id="floor-steps-list"></div>
-
-          <div style="border-top:1px solid var(--border-hairline); margin-top:16px; padding-top:14px;">
-            <h3 style="font-size:0.95rem;">Required Physical Tools</h3>
-            <div class="tool-chips" id="floor-tools-list"></div>
-            <p id="floor-category-limit" style="font-size:0.78rem; color:var(--warn); margin:10px 0 0;"></p>
-          </div>
-
-          <div style="border-top:1px solid var(--border-hairline); margin-top:16px; padding-top:14px;">
-            <h3 style="font-size:0.95rem;">Seeded Random Cartons (Defeats Golden Samples)</h3>
-            <p style="font-size:0.78rem; color:var(--text-muted); margin:4px 0 6px;">Tap a carton to assign it to the next evidence capture.</p>
-            <div class="carton-grid" id="floor-carton-grid"></div>
-          </div>
-
-          <div style="border-top:1px solid var(--border-hairline); margin-top:16px; padding-top:14px;">
-            <h3 style="font-size:0.95rem;">Live AQL Counter (Deterministic)</h3>
-            <div class="calc-results-bar" style="grid-template-columns:repeat(3,1fr); margin-top:10px; padding-top:0; border:0;">
-              <div class="calc-stat"><div class="val" id="floor-cnt-crit">0</div><div class="lbl">Crit (Re <span id="floor-re-crit">1</span>)</div></div>
-              <div class="calc-stat"><div class="val" id="floor-cnt-maj">0</div><div class="lbl">Major (Ac <span id="floor-ac-maj">0</span>)</div></div>
-              <div class="calc-stat"><div class="val" id="floor-cnt-min">0</div><div class="lbl">Minor (Ac <span id="floor-ac-min">0</span>)</div></div>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ============ VIEW 4: HUMAN QC ESCALATION QUEUE ============ -->
-    <section id="view-review" class="view-section" hidden aria-label="Human QC Review Queue">
-      <div class="page-header">
-        <div>
-          <span class="section-kicker">Trust &amp; Liability Guardrail</span>
-          <h1>Human QC 3-Min Defect Reel Review</h1>
-          <p class="page-subtitle">Automatically catches orders &gt;$30,000, low-confidence findings (&lt;82%), borderline AQL counts, and interrupted camera feeds before any PASS certificate is released.</p>
-        </div>
-      </div>
-
-      <div class="review-grid">
-        <div class="queue-list" id="review-queue-list"></div>
-        <div class="surface surface-pad" id="review-detail-pane">
-          <p style="color:var(--text-muted);">Select an inspection from the queue to review flagged evidence keyframes and sign off.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ VIEW 5: VERIFIED AUDIT CERTIFICATE ============ -->
+    <!-- ============ PAGE 5: VERIFIED CERTIFICATE ============ -->
     <section id="view-certificate" class="view-section" hidden aria-label="Verified Audit Certificate">
+      <div class="back-bar no-print">
+        <button type="button" class="back-btn" data-back>← Back to Audits</button>
+        <span class="breadcrumb-text">Home / Audits / Certificate</span>
+      </div>
+
       <div class="page-header no-print">
         <div>
-          <span class="section-kicker">Tamper-Evident Executive Report</span>
+          <span class="section-kicker">SHA-256 Tamper Check</span>
           <h1>Verified Audit Certificate</h1>
-          <p class="page-subtitle">Recompute the full SHA-256 chain live, inspect AQL results, verify scope disclosures, or print an executive PDF.</p>
+          <p class="page-subtitle">Recompute the full cryptographic evidence chain right in your browser, print to PDF, or export JSON.</p>
         </div>
-        <div class="toolbar-group">
-          <select id="cert-inspection-select" class="select" style="min-width:250px;" aria-label="Select inspection certificate"></select>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <select id="cert-inspection-select" class="select" style="min-width:220px;" aria-label="Select inspection"></select>
           <button type="button" class="btn btn-dark btn-sm" id="btn-verify-chain">Verify SHA-256 Chain</button>
-          <button type="button" class="btn btn-secondary btn-sm" id="btn-print-cert">Print / Save PDF</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-print-cert">Print / PDF</button>
           <button type="button" class="btn btn-secondary btn-sm" id="btn-export-json">Export JSON</button>
         </div>
       </div>
 
-      <div id="cert-verify-banner" class="notice-box notice-pass no-print" style="margin-bottom:16px;" hidden></div>
+      <div id="cert-verify-banner" class="notice-box notice-pass no-print" style="margin-bottom:14px;" hidden></div>
       <div class="cert-sheet" id="cert-sheet-content"></div>
     </section>
 
-    <!-- ============ VIEW 6: HONEST UNIT ECONOMICS ============ -->
-    <section id="view-economics" class="view-section" hidden aria-label="Honest Unit Economics Simulator">
+    <!-- ============ PAGE 6: CONTACT ============ -->
+    <section id="view-contact" class="view-section" hidden aria-label="Contact Us">
+      <div class="back-bar">
+        <button type="button" class="back-btn" data-back>← Back to Home</button>
+        <span class="breadcrumb-text">Home / Contact</span>
+      </div>
+
       <div class="page-header">
         <div>
-          <span class="section-kicker">No Hype • Full Operational COGS</span>
-          <h1>Honest Unit Economics &amp; Margin Simulator</h1>
-          <p class="page-subtitle">Compare API-only illusions against true all-in gross margins including WebRTC TURN relays, storage egress, retry buffers, payment fees, support, and human QC escalation.</p>
+          <span class="section-kicker">Get In Touch</span>
+          <h1>Contact kuchbhi</h1>
+          <p class="page-subtitle">Example contact information for this sample showcase — replace with your official business contact details before public launch.</p>
         </div>
       </div>
 
-      <div class="econ-grid">
+      <div class="contact-grid">
         <div class="surface surface-pad">
-          <h2 style="font-size:1.15rem; margin-bottom:16px;">Model Assumptions</h2>
+          <span class="badge badge-warn" style="margin-bottom:12px;">EXAMPLE CONTACT DETAILS</span>
+          <h2 style="font-size:1.3rem; margin-bottom:10px;">Reach Our Team</h2>
 
-          <div class="form-grid" style="grid-template-columns:1fr; gap:12px;">
-            <div class="field">
-              <label for="econ-country">Sourcing Region (Agency Baseline)</label>
-              <select id="econ-country" class="select">
-                <option value="china" selected>China ($268–$450/day agency)</option>
-                <option value="vietnam">Vietnam ($249–$420/day agency)</option>
-                <option value="india">India ($100–$220/day local ISO)</option>
-              </select>
+          <div class="contact-item">
+            <div>
+              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Email Support</div>
+              <div class="mono" style="font-weight:600;">hello@kuchbhi-demo.example</div>
             </div>
-            <div class="field">
-              <label for="econ-tier">Pricing Tier</label>
-              <select id="econ-tier" class="select">
-                <option value="screening">Pre-Check Screening ($49/audit)</option>
-                <option value="payg" selected>Pay-As-You-Go ($79/audit)</option>
-                <option value="growth">Growth SaaS ($499 / 10 audits)</option>
-                <option value="enterprise">Brand Scale ($2,499 / 60 audits)</option>
-              </select>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy="hello@kuchbhi-demo.example">Copy</button>
+          </div>
+          <div class="contact-item">
+            <div>
+              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Phone / WhatsApp (Example)</div>
+              <div class="mono" style="font-weight:600;">+91 98765 00000</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy="+91 98765 00000">Copy</button>
+          </div>
+          <div class="contact-item">
+            <div>
+              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Example Office Address</div>
+              <div style="font-size:0.9rem; font-weight:600;">Plot 14, Export Hub Tower, Sector 62, Noida, UP 201309, India</div>
             </div>
           </div>
-
+          <div class="contact-item">
+            <div>
+              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Support Hours</div>
+              <div style="font-size:0.9rem; font-weight:600;">Mon–Sat • 9:00 AM – 8:00 PM IST (GMT +5:30)</div>
+            </div>
+          </div>
           <div style="margin-top:16px;">
-            <div class="range-row">
-              <div class="range-head"><label for="econ-duration">Inspection Duration</label><span class="mono" id="val-duration">45 min</span></div>
-              <input type="range" id="econ-duration" min="15" max="90" step="5" value="45">
-            </div>
-            <div class="range-row">
-              <div class="range-head"><label for="econ-translation">Active Translation</label><span class="mono" id="val-translation">15 min</span></div>
-              <input type="range" id="econ-translation" min="0" max="60" step="5" value="15">
-            </div>
-            <div class="range-row">
-              <div class="range-head"><label for="econ-retry">AI Retry / Re-check Buffer</label><span class="mono" id="val-retry">1.6×</span></div>
-              <input type="range" id="econ-retry" min="1.0" max="3.0" step="0.1" value="1.6">
-            </div>
-            <div class="range-row">
-              <div class="range-head"><label for="econ-escalation">Human QC Escalation Rate</label><span class="mono" id="val-escalation">28%</span></div>
-              <input type="range" id="econ-escalation" min="0" max="100" step="2" value="28">
-            </div>
-            <label style="display:flex; align-items:center; gap:8px; font-size:0.84rem; font-weight:500; cursor:pointer;">
-              <input type="checkbox" id="econ-lowbw"> Enable 4G Low-Bandwidth Keyframe Mode
-            </label>
+            <a href="#buyer" class="btn btn-primary btn-sm">Need Live Video? Contact the Buyer →</a>
           </div>
         </div>
 
-        <div>
-          <div class="kpi-strip" style="grid-template-columns:repeat(3, minmax(0,1fr));">
-            <div class="kpi-tile">
-              <div class="kpi-label">API-Only Margin (Pitch Illusion)</div>
-              <div class="kpi-val" id="econ-api-margin">96.3%</div>
-              <div class="kpi-sub mono" id="econ-api-cogs">$2.02 COGS</div>
+        <div class="surface surface-pad">
+          <h2 style="font-size:1.3rem; margin-bottom:6px;">Send a Message</h2>
+          <p style="font-size:0.86rem; color:var(--text-secondary); margin:0 0 16px;">Saved locally in this browser demo with an instant reference ID.</p>
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="cf-name">Your Name</label>
+                <input type="text" id="cf-name" class="input" required placeholder="e.g. Rahul Sharma">
+              </div>
+              <div class="field">
+                <label for="cf-email">Email Address</label>
+                <input type="email" id="cf-email" class="input" required placeholder="name@company.com">
+              </div>
+              <div class="field field-full">
+                <label for="cf-topic">Topic</label>
+                <select id="cf-topic" class="select">
+                  <option>Book a Pilot Inspection</option>
+                  <option>Buyer / Enterprise Plan ($499/mo)</option>
+                  <option>Report an AI Photo Alert / Support</option>
+                  <option>Partnership &amp; Investor Inquiry</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="cf-msg">Message</label>
+                <textarea id="cf-msg" class="textarea" required placeholder="Tell us about your shipment, sourcing city, or question…"></textarea>
+              </div>
             </div>
-            <div class="kpi-tile" style="border-color:var(--accent);">
-              <div class="kpi-label">Honest All-In Gross Margin</div>
-              <div class="kpi-val" id="econ-honest-margin" style="color:var(--accent);">84.1%</div>
-              <div class="kpi-sub mono" id="econ-allin-cogs">$12.50 all-in COGS</div>
-            </div>
-            <div class="kpi-tile">
-              <div class="kpi-label">Buyer Savings vs Agency Mid</div>
-              <div class="kpi-val" id="econ-buyer-savings">74.4%</div>
-              <div class="kpi-sub mono" id="econ-savings-usd">Saves $230 / visit</div>
-            </div>
-          </div>
-
-          <div id="econ-warning" class="notice-box notice-warn" style="margin-bottom:16px;" hidden></div>
-
-          <div class="surface surface-pad">
-            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-              <h2 style="font-size:1.15rem;">Per-Audit COGS Waterfall</h2>
-              <span class="mono" style="font-size:0.78rem; color:var(--text-muted);" id="econ-region-note"></span>
-            </div>
-            <div class="waterfall-list" id="econ-waterfall"></div>
-          </div>
+            <button type="submit" class="btn btn-primary" style="margin-top:14px;">Submit Inquiry</button>
+          </form>
+          <div id="contact-receipt" class="notice-box notice-pass" style="margin-top:14px;" hidden></div>
         </div>
       </div>
     </section>
@@ -580,38 +719,66 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span><strong>VeriSight AI</strong> — Visual Pre-Shipment Screening &amp; Human-Escalated QC Operating System.</span>
-      <span class="mono" style="font-size:0.74rem;">Scope boundary: visual/label/count checks only. Not a substitute for ISO/IEC 17020 PVoC or destructive lab testing.</span>
+      <span><strong>kuchbhi</strong> — Live Pre-Shipment Inspection, Video Buyer Calls &amp; AI Photo Fraud Shield.</span>
+      <span class="mono" style="font-size:0.74rem;">Works on Mobile, Tablet &amp; Desktop • Visual screening only (not ISO/IEC 17020 PVoC).</span>
     </div>
   </footer>
 
-  <!-- ============ NATIVE MODAL: CREATE INSPECTION ============ -->
+  <!-- ================= NATIVE MODAL: PREMIUM UNLOCK ================= -->
+  <dialog id="premium-dialog" closedby="any" aria-labelledby="premium-title">
+    <div class="dialog-head">
+      <h1 id="premium-title">Unlock kuchbhi Premium</h1>
+      <button type="button" class="btn btn-ghost btn-sm" id="btn-close-premium" aria-label="Close">✕</button>
+    </div>
+    <div class="dialog-body">
+      <div class="notice-box notice-warn" id="premium-reason-box" style="margin-bottom:16px;">
+        Free plan includes <strong>unlimited text messaging</strong> and <strong>3 shared photos</strong> with AI detection. Upgrade to share unlimited photos!
+      </div>
+      <div class="pricing-grid" style="grid-template-columns:repeat(2, minmax(0,1fr));">
+        <div class="pricing-card featured">
+          <span class="badge badge-pass" style="width:fit-content;">PRO • BEST FOR SELLERS</span>
+          <div class="price-num">$29 <span style="font-size:0.82rem; font-weight:500; color:var(--text-muted);">/mo (₹2,499)</span></div>
+          <ul class="price-list">
+            <li><strong>Unlimited photo shares</strong> in buyer chat</li>
+            <li>Deep AI metadata &amp; pixel forensic alerts</li>
+            <li>Unlimited video calls with AI co-pilot</li>
+            <li>SHA-256 verified certificate exports</li>
+          </ul>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-unlock-pro-demo">Unlock Pro (Demo)</button>
+        </div>
+        <div class="pricing-card">
+          <span class="badge badge-info" style="width:fit-content;">BUSINESS • TEAMS</span>
+          <div class="price-num">$99 <span style="font-size:0.82rem; font-weight:500; color:var(--text-muted);">/mo (₹8,499)</span></div>
+          <ul class="price-list">
+            <li>Everything in Pro + 5 team seats</li>
+            <li>Recorded HD inspection vault</li>
+            <li>Priority Human QC 3-min reel escalation</li>
+            <li>Custom brand logo on certificates</li>
+          </ul>
+          <button type="button" class="btn btn-ocean btn-sm" id="btn-unlock-biz-demo">Unlock Business (Demo)</button>
+        </div>
+      </div>
+      <p style="font-size:0.78rem; color:var(--text-muted); margin:14px 0 0; text-align:center;">
+        Honest Demo Notice: Clicking "Unlock (Demo)" activates Premium locally in your browser with <strong>no real payment charged</strong>. Integrate Razorpay/Stripe keys for live billing.
+      </p>
+    </div>
+  </dialog>
+
+  <!-- ================= NATIVE MODAL: CREATE INSPECTION ================= -->
   <dialog id="new-audit-dialog" closedby="any" aria-labelledby="new-audit-title">
     <div class="dialog-head">
       <h1 id="new-audit-title">Create New Pre-Shipment Inspection</h1>
-      <button type="button" class="btn btn-ghost btn-sm" id="btn-close-new-dialog" aria-label="Close modal">✕</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="btn-close-new-dialog" aria-label="Close">✕</button>
     </div>
     <form id="new-audit-form">
       <div class="dialog-body">
         <div class="form-grid">
+          <div class="field"><label for="na-buyer">Buyer / Brand Name</label><input type="text" id="na-buyer" class="input" required value="Meridian DTC Goods (USA)"></div>
+          <div class="field"><label for="na-po">Purchase Order #</label><input type="text" id="na-po" class="input mono" required value="PO-91240"></div>
+          <div class="field"><label for="na-factory">Factory / Supplier</label><input type="text" id="na-factory" class="input" required value="Apex Home Textiles"></div>
+          <div class="field"><label for="na-city">City</label><input type="text" id="na-city" class="input" required value="Noida, UP"></div>
           <div class="field">
-            <label for="na-buyer">Buyer / Brand Name</label>
-            <input type="text" id="na-buyer" class="input" required value="Meridian DTC Goods (USA)">
-          </div>
-          <div class="field">
-            <label for="na-po">Purchase Order #</label>
-            <input type="text" id="na-po" class="input mono" required value="PO-91240">
-          </div>
-          <div class="field">
-            <label for="na-factory">Factory / Supplier</label>
-            <input type="text" id="na-factory" class="input" required value="Apex Home Textiles">
-          </div>
-          <div class="field">
-            <label for="na-city">City</label>
-            <input type="text" id="na-city" class="input" required value="Noida, UP">
-          </div>
-          <div class="field">
-            <label for="na-country">Sourcing Country</label>
+            <label for="na-country">Country</label>
             <select id="na-country" class="select">
               <option value="india">India</option>
               <option value="china">China</option>
@@ -619,60 +786,33 @@
             </select>
           </div>
           <div class="field">
-            <label for="na-category">Product Category</label>
+            <label for="na-category">Category</label>
             <select id="na-category" class="select">
-              <option value="apparel_labels">Apparel, Care Labels &amp; Polybags (86% visual)</option>
-              <option value="homeware_packaging">Homeware, Ceramics &amp; Packaging (82% visual)</option>
-              <option value="retail_packaging">Printed Retail Boxes &amp; Kitting (91% visual)</option>
-              <option value="light_electronics">Light Consumer Goods &amp; Power Check (68% visual)</option>
-              <option value="regulated_chemical_lab">Chemicals / EV Batteries / PVoC (OUT OF SCOPE)</option>
+              <option value="apparel_labels">Apparel &amp; Care Labels</option>
+              <option value="homeware_packaging">Homeware &amp; Packaging</option>
+              <option value="retail_packaging">Retail Boxes &amp; Kitting</option>
+              <option value="light_electronics">Light Consumer Goods</option>
+              <option value="regulated_chemical_lab">Chemicals / PVoC (OUT OF SCOPE)</option>
             </select>
           </div>
+          <div class="field"><label for="na-order-value">Order Value (USD)</label><input type="number" id="na-order-value" class="input mono" min="500" step="500" value="19500" required></div>
+          <div class="field"><label for="na-lot-size">Lot Size (Units)</label><input type="number" id="na-lot-size" class="input mono" min="2" max="500000" value="1500" required></div>
+          <div class="field"><label for="na-upc">Units / Carton</label><input type="number" id="na-upc" class="input mono" min="1" value="25" required></div>
           <div class="field">
-            <label for="na-order-value">Order Value (USD)</label>
-            <input type="number" id="na-order-value" class="input mono" min="500" step="500" value="19500" required>
-          </div>
-          <div class="field">
-            <label for="na-lot-size">Lot Size (Units)</label>
-            <input type="number" id="na-lot-size" class="input mono" min="2" max="500000" value="1500" required>
-          </div>
-          <div class="field">
-            <label for="na-upc">Units Per Carton</label>
-            <input type="number" id="na-upc" class="input mono" min="1" value="25" required>
-          </div>
-          <div class="field">
-            <label for="na-mode">Inspection Mode</label>
-            <select id="na-mode" class="select">
-              <option value="screening">Pre-Inspection Screening ($49)</option>
-              <option value="blind_live">Blind Anti-Spoof Live ($79)</option>
-              <option value="hybrid_human">Hybrid + Mandatory Human QC (+$29)</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="na-major-aql">Major Defect AQL</label>
+            <label for="na-major-aql">Major AQL</label>
             <select id="na-major-aql" class="select mono">
-              <option value="1.5">1.5 (Retail Strict)</option>
+              <option value="1.5">1.5 (Strict)</option>
               <option value="2.5" selected>2.5 (Standard)</option>
               <option value="4.0">4.0</option>
             </select>
           </div>
-          <div class="field">
-            <label for="na-language">Floor Language</label>
-            <select id="na-language" class="select">
-              <option value="hinglish" selected>Hinglish</option>
-              <option value="hi">Hindi</option>
-              <option value="en">English</option>
-              <option value="zh">Mandarin</option>
-              <option value="vi">Vietnamese</option>
-            </select>
-          </div>
         </div>
-        <div id="na-scope-warning" class="notice-box notice-danger" style="margin-top:14px;" hidden></div>
+        <div id="na-scope-warning" class="notice-box notice-danger" style="margin-top:12px;" hidden></div>
         <div id="na-value-warning" class="notice-box notice-warn" style="margin-top:10px;" hidden></div>
       </div>
       <div class="dialog-foot">
         <button type="button" class="btn btn-secondary" id="btn-cancel-new-dialog">Cancel</button>
-        <button type="submit" class="btn btn-primary" autofocus>Create &amp; Generate Challenge Link</button>
+        <button type="submit" class="btn btn-primary">Create Inspection</button>
       </div>
     </form>
   </dialog>
