@@ -194,13 +194,6 @@ function goBack() {
     navigate('audits', { forceDirection: 'backward' });
     return;
   }
-  if (state.routeHistory.length > 1) {
-    state.routeHistory.pop();
-    const prevRoute = state.routeHistory[state.routeHistory.length - 1] || 'home';
-    navigate(prevRoute, { pushHistory: false, forceDirection: 'backward' });
-    history.replaceState({ route: prevRoute }, '', `#${prevRoute}`);
-    return;
-  }
   navigate('home', { forceDirection: 'backward' });
 }
 
